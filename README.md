@@ -114,7 +114,7 @@ Dividing a network into smaller networks called subnets
 - seperate groups of devices
 - Improve network  management and security
 ### Example
-A Large neighbourhood divided into different streets
+A Large neighbour hood divided into different streets
 ### What I Learned 
 Subnetting is the process of dividing a network into smaller more manageable networks for efficiency called subnets
 e.g, a /24 network can be divided into multiple /26 networks
