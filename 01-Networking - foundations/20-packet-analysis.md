@@ -183,7 +183,7 @@ That is 2606:4700:10::ac42:9343 and 2606:4700:10::6814:179 a in which the result
 ## Lessons Learnt 
 tcpdump monitors DNS traffic on a network interface selected, DNS uses UDP port 53, A record contains IPV4 address, AAAA record contains IPV6 address, DNS query IDS helps one to associate responses with their requests
 ## Conclusion 
-tcpdump and nslookup together enables one to observe DNS traffic and verify the return addresses, observed both A and AAAA queries and I have learnt how DNS help devices to obtain IP addresses for domain name
+`tcpdump` and `nslookup` together enables one to observe DNS traffic and verify the return addresses, observed both A and AAAA queries and I have learnt how DNS help devices to obtain IP addresses for domain name
 ## Practical lab 11: DNS Caching and TTL
 ### Objective
 The purpose is to understand why DNS answers can be reused and why they can change with time, TTL stands for time to live and in which in DNS it tells a resolver how long a DNS record may be cached before being refreshed 
